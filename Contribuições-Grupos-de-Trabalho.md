@@ -1,4 +1,4 @@
-###2021 - Primeiro Semestre
+### 2021 - Primeiro Semestre
 Alexandre Saura - github.com/alexandresaura
 
 Fábio Thomaz - github.com/FabioTV
@@ -16,7 +16,7 @@ Victor Gabriel - github.com/VictorGMM
 Vitor Kuribara - github.com/Haxr213
 
 
-###2021 - Segundo Semestre
+### 2021 - Segundo Semestre
 Alexandre Saura - github.com/alexandresaura
 
 Fábio Thomaz - github.com/FabioTV
